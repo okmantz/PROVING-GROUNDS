@@ -36,8 +36,11 @@ export async function signUp(email, password, name){
 export async function signIn(email, password){
   email = email.trim().toLowerCase();
   if (mode === 'cloud') return cloud.signIn(email, password);
-  const a = read(AKEY, []).find(x => x.email === email);
-  if (!a || a.hash !== await hash(password, a.salt)) throw new Error('Email or password is incorrect. Device accounts only exist in the browser where you made them.');
+  const all = read(AKEY, []), a = all.find(x => x.email === email);
+  if (!a) throw new Error(all.length
+    ? 'No account with that email on this device. Check the spelling, or choose Create account.'
+    : 'There is no account in this browser yet. Choose Create account first. Until cloud sync is turned on, accounts only exist in the browser where they were made.');
+  if (a.hash !== await hash(password, a.salt)) throw new Error('That password is not right. Try again.');
   write(SKEY, a.id);
 }
 export async function signOut(){
