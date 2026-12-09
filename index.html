@@ -2,25 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Proving Grounds — where writers get better and get published</title>
 <meta name="description" content="A writing studio, short rigorous courses, and a publishing desk for finding agents, editors and paid work.">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#f4f2ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1121" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Proving">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:wght@400..800&display=swap">
+<style>
+/* Shown instantly, before the main stylesheet arrives. */
+html{background:#f4f2ed}
+@media (prefers-color-scheme:dark){html{background:#0b1121}}
+body{margin:0}
+.boot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;min-height:100vh;min-height:100dvh;font:500 1.5rem Georgia,serif;color:#6a7490}
+.boot img{width:56px;height:56px;border-radius:14px;animation:bootpulse 1.8s ease-in-out infinite}
+@keyframes bootpulse{50%{transform:scale(.94);opacity:.8}}
+</style>
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div id="app"><div class="boot">Proving Grounds</div></div>
+<div id="app"><div class="boot" role="status"><img src="icons/icon.svg" alt="" width="56" height="56"><span>Proving Grounds</span></div></div>
 <div id="toasts" role="status" aria-live="polite"></div>
 <noscript><p style="padding:2rem">Proving Grounds needs JavaScript turned on.</p></noscript>
+<script src="js/boot-guard.js"></script>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>

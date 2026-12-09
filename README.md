@@ -5,7 +5,9 @@ Plain HTML, CSS and JavaScript. No build step.
 
 ## Put it live (GitHub Pages)
 
-1. Copy everything in this folder to the root of the repo (including `.nojekyll`) and push to `main`.
+1. Copy everything in this folder to the root of the repo (including the empty `.nojekyll` file) and push to `main`.
+   `.nojekyll` tells GitHub Pages to serve every file as-is. Without it, Pages silently skips any file or folder
+   whose name starts with `_` or `.`. Never name an app file with a leading underscore.
 2. Repo → **Settings → Pages → Deploy from a branch → `main` / `(root)`**.
 3. Open `https://okmantz.github.io/PROVING-GROUNDS/`.
 
@@ -36,6 +38,7 @@ Each writer pastes their own Anthropic API key in Settings. It stays in their br
 
     index.html            page shell
     css/app.css           design system (light and dark)
+    js/boot-guard.js      shows a fix-it screen if the app ever fails to load
     js/main.js            routing and app shell
     js/lib/               storage, accounts, sync, AI
     js/views/             one file per screen
@@ -55,3 +58,9 @@ Agency, market and job links are in `js/disciplines/writing/directory.js` (compi
 Check them a few times a year. Live jobs come from the public Jobicy API, with attribution.
 
 After changing files, bump `CACHE` in `sw.js` if you add or rename any.
+
+## If the app is stuck on the title screen
+
+After about nine seconds (or at once if a file is missing) the app shows "could not start" with two buttons.
+**Clear saved app files and reload** removes the offline copy and fetches everything fresh; your writing is not touched.
+If it still fails, open the browser's developer tools → Network and look for a red 404: that file is missing from the repo.
