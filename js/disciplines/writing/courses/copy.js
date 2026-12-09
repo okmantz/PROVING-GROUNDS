@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'copy', form: 'copy', title: 'Copywriting and freelance', level: 'Career',
   blurb: 'Writing that gets paid: research, headlines, pages, emails and clients.',

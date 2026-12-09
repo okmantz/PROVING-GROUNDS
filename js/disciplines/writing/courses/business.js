@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'business', form: 'any', title: 'Publishing and the business', level: 'Career',
   blurb: 'Paths to publication, queries, contracts, scams and building a career.',

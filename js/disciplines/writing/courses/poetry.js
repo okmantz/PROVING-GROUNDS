@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'poetry', form: 'poetry', title: 'Poetry', level: 'Core',
   blurb: 'Image, line, sound, form and the turn.',

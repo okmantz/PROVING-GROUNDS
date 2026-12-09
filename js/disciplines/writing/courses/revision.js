@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'revision', form: 'any', title: 'Revision and self-editing', level: 'Essential',
   blurb: 'The skill that separates drafts from published work.',

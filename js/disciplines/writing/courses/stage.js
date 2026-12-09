@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'stage', form: 'play', title: 'Playwriting', level: 'Specialist',
   blurb: 'Live bodies, one space, language as action.',

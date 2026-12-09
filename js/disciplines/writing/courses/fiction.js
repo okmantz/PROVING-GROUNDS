@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'fiction', form: 'fiction', title: 'Fiction and prose', level: 'Core',
   blurb: 'Scene, character, point of view, dialogue and the sentences that carry them.',

@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'screen', form: 'screenplay', title: 'Screenwriting', level: 'Core',
   blurb: 'Format, visual storytelling, structure and a script people finish reading.',

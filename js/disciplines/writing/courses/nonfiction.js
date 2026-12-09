@@ -1,4 +1,4 @@
-import { L } from './_kit.js';
+import { L } from './kit.js';
 export default {
   id: 'nonfiction', form: 'essay', title: 'Essay and memoir', level: 'Core',
   blurb: 'Turn lived experience and research into work with a point.',
