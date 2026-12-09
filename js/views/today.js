@@ -49,7 +49,7 @@ export default function today(el){
     const name = (s.name || '').split(' ')[0];
 
     set(el, html`
-      <header class="page-head"><div><h1>${hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening'}${name && `, ${name}`}</h1>
+      <header class="page-head"><div><p class="eyebrow">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening'}${name && `, ${name}`}</h1>
         <p class="lede">${met ? 'Today’s page is filled. Anything more is a bonus.' : s.days.includes(new Date().getDay()) ? `${s.minutes} minutes today. Start anywhere below.` : 'A day off. Write only if you want to.'}</p></div></header>
 
       <div class="today-grid">
